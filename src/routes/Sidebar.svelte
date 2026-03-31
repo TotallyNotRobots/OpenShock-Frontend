@@ -7,6 +7,7 @@
     KeyRound,
     Link,
     MonitorSmartphone,
+    Package,
     Router,
     Settings,
     Share2,
@@ -16,6 +17,7 @@
     Wrench,
     Zap,
   } from '@lucide/svelte';
+  import { PUBLIC_REPO_SERVER_ADMIN_ENABLED } from '$env/static/public';
   import { asset, resolve } from '$app/paths';
   import { page } from '$app/state';
   import type { Pathname } from '$app/types';
@@ -158,6 +160,24 @@
           },
         ],
       },
+      ...(PUBLIC_REPO_SERVER_ADMIN_ENABLED === 'true'
+        ? [
+            {
+              title: 'Repository Server',
+              Icon: Package,
+              subItems: [
+                {
+                  title: 'Desktop',
+                  href: '/admin/repo-server/desktop' as Pathname,
+                },
+                {
+                  title: 'Firmware',
+                  href: '/admin/repo-server/firmware' as Pathname,
+                },
+              ],
+            },
+          ]
+        : []),
       {
         title: 'Hangfire',
         Icon: Timer,
