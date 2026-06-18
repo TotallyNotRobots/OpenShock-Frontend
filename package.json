@@ -51,7 +51,7 @@
 		"prettier-plugin-tailwindcss": "^0.7.2",
 		"rollup-plugin-license": "^3.7.0",
 		"semver": "^7.7.4",
-		"svelte": "^5.55.2",
+		"svelte": "^5.55.7",
 		"svelte-check": "^4.4.6",
 		"svelte-sonner": "^1.1.0",
 		"sveltekit-superforms": "^2.30.1",
